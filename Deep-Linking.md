@@ -1,3 +1,5 @@
+Requires viv 1.0.8
+
 ## Definition of variables
 `<Roku IP Address>` - the IP address of the Roku device you want to launch media on
 
