@@ -1,9 +1,11 @@
 ## Definition of variables
 `<Roku IP Address>` - the IP address of the Roku device you want to launch media on
 
+`<collectionType>` - the type of media the collection you want to play contains
+
 `<contentID>` - the guid ID of the media you want to play
 
-`<MediaType>` - the type of media you want to play.
+`<MediaType>` - the type of media you want to play
 
 `<seriesID>` - the guid ID of the TV series you want to play
 
@@ -27,6 +29,25 @@ http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067
 ### Boxset
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`boxset`
 
+### Collection Folder
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`collectionfolder`&collectionType=`movies`
+
+Valid collectionType values are:
+* books - use for audiobooks
+* boxsets
+* collectionfolder
+* homevideos - use for photos
+* movies
+* music
+* musicvideos
+* tvshows
+
+### Live TV Channel
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`tvchannel`
+
+### Live TV Program
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`program`
+
 ### Movie
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`movie`
 
@@ -35,6 +56,21 @@ http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067
 
 ### Music Artist
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`musicartist`
+
+### Music Video
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`musicvideo`
+
+### Person
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`person`
+
+### Photo
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`photo`
+
+### Photo Album
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`photoalbum`
+
+### Playlist
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`playlist`
 
 ### Recording
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`recording`
@@ -47,6 +83,19 @@ http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067
 
 ### TV Series
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`series`
+
+### User View
+http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`userview`&collectionType=`movies`
+
+Valid collectionType values are:
+* books - use for audiobooks
+* boxsets
+* collectionfolder
+* homevideos - use for photos
+* movies
+* music
+* musicvideos
+* tvshows
 
 ### Video
 http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`video`
