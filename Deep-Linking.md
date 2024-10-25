@@ -24,8 +24,8 @@ http://`<Roku IP Address>`:8060/launch/782030?contentID=`<contentID>`&MediaType=
 Remember to change the `<Roku IP Address>` and `<contentID>` variables to your values. **The values used below are examples and will not work for you.**
 
 ```diff
-+ http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=audio
-- http://<Your Roku IP Address>:8060/launch/782030?contentID=<Your Desired Content ID>&MediaType=audio
+- http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=audio
++ http://<Your Roku IP Address>:8060/launch/782030?contentID=<Your Desired Content ID>&MediaType=audio
 ```
 
 ### Audio
