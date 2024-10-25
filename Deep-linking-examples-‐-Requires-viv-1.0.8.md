@@ -14,5 +14,7 @@ http://`<Roku IP Address>`:8060/launch/782030?contentID=`<Content ID>`&MediaType
 
 `782030` - is the channel ID for viv. Without it, the Roku device does not know which channel to launch.
 
+## Examples URLs for each media type
+
 ### Movie
 http://`192.31.111.79`:8060/launch/782030??contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`movie`
