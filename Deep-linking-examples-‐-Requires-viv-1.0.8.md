@@ -5,7 +5,7 @@
 
 `<MediaType>` - the type of media you want to play.
 
-`<seriesID> - the guid ID of the TV series you want to play
+`<seriesID>` - the guid ID of the TV series you want to play
 
 ## Sample URL
 This is what a URL will look like that you will need to post to for deep linking to work. The static parts of the URL are also important.
