@@ -29,16 +29,24 @@ Remember to change the `<Roku IP Address>` and `<contentID>` variables to your v
 ```
 
 ### Audio
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`audio`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=audio
+```
 
 ### Audiobook
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`audiobook`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=audiobook
+```
 
 ### Boxset
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`boxset`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=boxset
+```
 
 ### Collection Folder
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`collectionfolder`&collectionType=`movies`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=collectionfolder&collectionType=movies
+```
 
 Valid collectionType values are:
 * books - use for audiobooks
@@ -51,49 +59,79 @@ Valid collectionType values are:
 * tvshows
 
 ### Live TV Channel
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`tvchannel`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=tvchannel
+```
 
 ### Live TV Program
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`program`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=program
+```
 
 ### Movie
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`movie`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=movie
+```
 
 ### Music Album
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`musicalbum`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=musicalbum
+```
 
 ### Music Artist
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`musicartist`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=musicartist
+```
 
 ### Music Video
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`musicvideo`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=musicvideo
+```
 
 ### Person
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`person`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=person
+```
 
 ### Photo
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`photo`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=photo
+```
 
 ### Photo Album
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`photoalbum`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=photoalbum
+```
 
 ### Playlist
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`playlist`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=playlist
+```
 
 ### Recording
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`recording`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=recording
+```
 
 ### TV Episode
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`episode`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=episode
+```
 
 ### TV Season
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`season`&seriesID=`91bbfa36933c45a59a13c381293fa372`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=season&seriesID=91bbfa36933c45a59a13c381293fa372
+```
 
 ### TV Series
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`series`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=series
+```
 
 ### User View
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`userview`&collectionType=`movies`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=userview&collectionType=movies
+```
 
 Valid collectionType values are:
 * books - use for audiobooks
@@ -106,4 +144,6 @@ Valid collectionType values are:
 * tvshows
 
 ### Video
-http://`192.31.111.79`:8060/launch/782030?contentID=`eaac8225ae7d41d59b338a70067a47d3`&MediaType=`video`
+```
+http://192.31.111.79:8060/launch/782030?contentID=eaac8225ae7d41d59b338a70067a47d3&MediaType=video
+```
