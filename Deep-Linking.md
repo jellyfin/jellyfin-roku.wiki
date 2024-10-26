@@ -20,6 +20,15 @@ http://`<Roku IP Address>`:8060/launch/782030?contentID=`<contentID>`&MediaType=
 
 `782030` - is the channel ID for viv. Without it, the Roku device does not know which channel to launch.
 
+## Deep linking without relaunching viv
+You can deep link to content without relaunching viv by sending an input command instead of a launch command. Everything except the command will remain the same as it uses all the same code behind the scenes.
+
+```diff
+- http://<Your Roku IP Address>:8060/launch/782030?contentID=<Your Desired Content ID>&MediaType=<MediaType>
++ http://<Your Roku IP Address>:8060/input?contentID=<Your Desired Content ID>&MediaType=<MediaType>
+```
+
+
 ## Example URLs for each media type
 Remember to change the `<Roku IP Address>` and `<contentID>` variables to your values. **The values used below are examples and will not work for you.**
 
