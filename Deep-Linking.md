@@ -1,5 +1,3 @@
-Requires viv 1.0.8
-
 ## Definition of variables
 `<Roku IP Address>` - the IP address of the Roku device you want to launch media on
 
@@ -18,10 +16,10 @@ http://`<Roku IP Address>`:8060/launch/782030?contentID=`<contentID>`&MediaType=
 
 `:8060` - the port number the Roku device watches for commands. Without it, the Roku device will never receive your commands.
 
-`782030` - is the channel ID for viv. Without it, the Roku device does not know which channel to launch.
+`782030` - is the channel ID for Jellyfin. Without it, the Roku device does not know which channel to launch.
 
-## Deep linking without relaunching viv
-You can deep link to content without relaunching viv by sending an input command instead of a launch command. Everything except the command will remain the same as it uses all the same code behind the scenes.
+## Deep linking without relaunching Jellyfin
+You can deep link to content without relaunching Jellyfin by sending an input command instead of a launch command. Everything except the command will remain the same as it uses all the same code behind the scenes.
 
 ```diff
 - http://<Your Roku IP Address>:8060/launch/782030?contentID=<Your Desired Content ID>&MediaType=<MediaType>
